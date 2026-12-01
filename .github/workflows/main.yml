@@ -2,8 +2,8 @@ name: Update Fund NAV
 
 on:
   schedule:
-    # 北京时间 22:00（UTC 14:00），每周一至周五运行
-    - cron: '0 14 * * 1-5'
+    # 北京时间 22:17（UTC 14:17），每周一至周五运行
+    - cron: '17 14 * * 1-5'
   workflow_dispatch:
 
 permissions:
