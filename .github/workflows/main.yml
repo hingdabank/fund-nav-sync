@@ -4,6 +4,8 @@ on:
   schedule:
     # 北京时间 22:17（UTC 14:17），每周一至周五运行
     - cron: '17 14 * * 1-5'
+    # 兜底触发：北京时间次日 07:35（UTC 23:35，欧美深夜队列极空闲）
+    - cron: '35 23 * * 1-5'
   workflow_dispatch:
 
 permissions:
